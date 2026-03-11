@@ -1,0 +1,1 @@
+Contents of log file and byte code files are present here which needs to be ignored.
